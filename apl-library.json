@@ -1,0 +1,20 @@
+{
+  "name": "aevyra_verdict",
+  "package": "aevyra-verdict",
+  "version": "1.0.0",
+  "title": "مكتبة aevyra_verdict للغة APL",
+  "description": "مكتبة aevyra_verdict للغة APL. كلمات عربية للغة APL تلف حزمة aevyra_verdict.",
+  "entry": "aevyra_verdict_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aevyra-verdict"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aevyra_verdict"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aevyra_verdict"
+}
